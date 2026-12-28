@@ -1,0 +1,21 @@
+ID,Stage,Template_Name,Message_Body,Best_Timing
+1,Booking,Instant Booking Confirmation,"Hi {{Name}}! Thank you for booking with {{SalonName}}. Confirmed: {{Service}} with {{Stylist}} on {{Date}} at {{Time}}. Reply to reschedule at least 4h prior.",Immediately after booking
+2,Reminder,24-Hour Reminder,"Good morning {{Name}}, gentle reminder for your {{Service}} tomorrow ({{Date}} at {{Time}}) with {{Stylist}} at {{SalonName}}. Reply YES to confirm.",24 hours before appointment
+3,Reminder,2-Hour Reminder,"Hi {{Name}}, we're getting your chair ready! Your {{Service}} at {{SalonName}} is in 2 hours ({{Time}}). Complimentary tea/espresso awaits!",2 hours before appointment
+4,Onboarding,First-Time Welcome,"Welcome to {{SalonName}}, {{Name}}! Send us 1-2 inspo photos for your {{Service}} before {{Date}} so {{Stylist}} can prepare.",1 day after first booking
+5,Prep,Pre-Color/Bridal Prep,"Hi {{Name}}, quick tip before {{Date}}: please arrive with clean, dry hair (washed 24h prior, no heavy oils) for best results.",24 hours before color/bridal
+6,Operations,Polite Late Check-In,"Hi {{Name}}, it's 10 mins past your {{Time}} slot at {{SalonName}}. Just checking if you're on your way—let us know your ETA!",10 mins after start time
+7,Recovery,No-Show Follow-Up,"Hi {{Name}}, we missed you today at {{SalonName}}! Hope everything is okay. Reply anytime or use {{BookingLink}} to reschedule.",2 hours after missed slot
+8,Operations,Reschedule Confirmation,"All set, {{Name}}! Your {{Service}} with {{Stylist}} is moved to {{NewDate}} at {{NewTime}}. Thank you for updating us!",Immediately on reschedule
+9,Aftercare,Post-Visit Thank You,"Thank you for visiting {{SalonName}} today, {{Name}}! Aftercare tip: wait 48h before your first wash for best longevity.",2 hours after checkout
+10,Aftercare,3-Day Check-In,"Hi {{Name}}, how is your hair/skin feeling 3 days after your {{Service}}? Reply anytime with questions!",3 days post-visit
+11,Retention,4-Week Rebooking,"Hi {{Name}}, it's been 4 weeks since your last {{Service}}! Want me to reserve your usual day/time next week?",28 days post-visit
+12,Retention,6-Week Color Refresh,"Hi {{Name}}, ready for a quick Gloss & Root Refresh? Book this week for a complimentary express conditioning ritual!",42 days post-color
+13,Win-Back,Dormant Client Offer,"Hi {{Name}}, we miss you at {{SalonName}}! Enjoy {{Offer}} on any service this month (valid until {{ExpiryDate}}): {{BookingLink}}",60-90 days inactive
+14,Loyalty,Birthday Month Gift,"Happy Birthday Month, {{Name}}! Celebrate with 20% OFF or a complimentary Hair Spa/Mini Facial this month. Reply BDAY!",1st of birth month
+15,Upsell,VIP Membership Pitch,"Hi {{Name}}, since you visit regularly, you'd save up to 30% with our VIP Glow Club. Want me to send the brochure?",After 3rd visit
+16,Referral,Referral Reward,"Hi {{Name}}, share code {{ReferralCode}} with a friend—they get {{Discount}} off their first visit and you get {{Reward}}!",1 day post-visit
+17,Fill-Slot,Last-Minute Cancellation,"Rare Same-Day Opening Today at {{Time}} with {{Stylist}}! Reply MINE within 30 mins to claim. First come, first served!",Immediately on cancellation
+18,Seasonal,Festive Early-Bird,"Festive & Wedding slots at {{SalonName}} are 70% full! Reserve your hair, skin & nail dates early: {{BookingLink}}",3 weeks before festive/wedding peak
+19,Gift,Digital Voucher Delivery,"Hi {{RecipientName}}, someone special sent you a {{SalonName}} Gift Voucher worth {{Amount}}! Code: {{VoucherCode}} (Valid until {{ExpiryDate}}).",Upon voucher purchase
+20,Sales,Bridal Inquiry Follow-Up,"Hi {{Name}}, thanks for inquiring about Bridal Glam for {{WeddingDate}}! Would you like to book a 15-min call or private trial?",Within 2 hours of inquiry

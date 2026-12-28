@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#FAF7F2"/>
+  <rect x="44" y="44" width="992" height="992" fill="none" stroke="#C9A96E" stroke-width="2.5"/>
+  <text x="540" y="170" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="8" fill="#8C6D62" font-weight="700">SKIN MYTH-BUSTER</text>
+  <text x="540" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="70" fill="#1C1614" font-weight="700">Dermaplaning Facts</text>
+  <rect x="120" y="360" width="840" height="220" rx="24" fill="#EFE7DC"/>
+  <text x="540" y="445" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#8C6D62" font-weight="700">MYTH ❌</text>
+  <text x="540" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#1C1614">"Peach fuzz grows back thicker &amp; darker."</text>
+  <rect x="120" y="620" width="840" height="220" rx="24" fill="#1C1614" stroke="#C9A96E" stroke-width="2"/>
+  <text x="540" y="705" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E" font-weight="700">FACT ✅</text>
+  <text x="540" y="770" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#FAF7F2">Hair follicles are untouched — only dead skin is lifted.</text>
+  <text x="540" y="945" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="4" fill="#8C6D62">ADD TO ANY FACIAL · @YOURSALONHANDLE</text>
+</svg>

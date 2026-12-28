@@ -1,0 +1,13 @@
+# DigiSeller Mart
+
+> India-first marketplace for digital products: templates, ebooks, courses, AI prompt packs, software and design assets made by independent creators. Prices are in INR. Buyers get purchases in a personal library; creators can open a storefront and list products.
+
+## Key pages
+- [Discover products](https://digiseller-mart.lovable.app/discover): search and filter by category, type, price and rating
+- [Categories](https://digiseller-mart.lovable.app/categories): browse by topic
+- [Sell on DigiSeller Mart](https://digiseller-mart.lovable.app/sell): open a creator storefront and list a product
+
+## Facts
+- Product pages list price, file formats, what is included, license and reviews.
+- Only verified buyers can review a product.
+- Some products are free and can be claimed into your library after signing in.

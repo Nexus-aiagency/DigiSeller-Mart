@@ -1,0 +1,234 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * DigiSeller Mart design system — "Kinetic glass"
+ * Dark, premium, creator-first. Space Grotesk display + Inter body.
+ * All colors are oklch semantic tokens. Never hardcode colors in components.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-license-surface: var(--license-surface);
+  --color-license-selected: var(--license-selected);
+  --color-license-border: var(--license-border);
+  --color-license-primary: var(--license-primary);
+  --color-license-highlight: var(--license-highlight);
+  --color-security-notice: var(--security-notice);
+  --color-document-paper: var(--document-paper);
+  --color-document-ink: var(--document-ink);
+  --color-document-muted: var(--document-muted);
+  --color-document-rule: var(--document-rule);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --shadow-glow: 0 16px 40px -10px color-mix(in oklab, var(--primary) 65%, transparent);
+  --shadow-panel: 0 40px 90px -30px oklch(0 0 0 / 0.7);
+}
+
+:root {
+  --radius: 1rem;
+  --license-surface: oklch(0.208 0.042 265.755);
+  --license-selected: oklch(0.279 0.041 260.031);
+  --license-border: oklch(0.372 0.044 257.287);
+  --license-primary: oklch(0.546 0.245 262.881);
+  --license-highlight: oklch(0.707 0.165 254.624);
+  --security-notice: oklch(0.828 0.189 84.429);
+  --document-paper: oklch(0.985 0.002 247.839);
+  --document-ink: oklch(0.208 0.042 265.755);
+  --document-muted: oklch(0.446 0.043 257.281);
+  --document-rule: oklch(0.929 0.013 255.508);
+
+  --background: oklch(0.16 0.033 264);
+  --foreground: oklch(0.97 0.005 250);
+
+  --card: oklch(0.22 0.032 264);
+  --card-foreground: oklch(0.97 0.005 250);
+  --popover: oklch(0.2 0.032 264);
+  --popover-foreground: oklch(0.97 0.005 250);
+
+  --primary: oklch(0.62 0.201 260);
+  --primary-foreground: oklch(0.99 0 0);
+
+  --secondary: oklch(0.26 0.032 264);
+  --secondary-foreground: oklch(0.97 0.005 250);
+
+  --muted: oklch(0.26 0.03 264);
+  --muted-foreground: oklch(0.72 0.024 258);
+
+  --accent: oklch(0.86 0.157 175);
+  --accent-foreground: oklch(0.18 0.035 264);
+
+  --destructive: oklch(0.64 0.221 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --success: oklch(0.75 0.16 160);
+
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.62 0.201 260);
+
+  --chart-1: oklch(0.62 0.201 260);
+  --chart-2: oklch(0.86 0.157 175);
+  --chart-3: oklch(0.7 0.14 300);
+  --chart-4: oklch(0.8 0.15 90);
+  --chart-5: oklch(0.68 0.18 20);
+
+  --sidebar: oklch(0.19 0.032 264);
+  --sidebar-foreground: oklch(0.97 0.005 250);
+  --sidebar-primary: oklch(0.62 0.201 260);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.26 0.032 264);
+  --sidebar-accent-foreground: oklch(0.97 0.005 250);
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-ring: oklch(0.62 0.201 260);
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Frosted glass surface used across the marketplace */
+@utility glass {
+  background-color: color-mix(in oklab, white 6%, transparent);
+  border: 1px solid color-mix(in oklab, white 12%, transparent);
+  backdrop-filter: blur(22px) saturate(140%);
+}
+
+@utility glass-strong {
+  background-color: color-mix(in oklab, white 9%, transparent);
+  border: 1px solid color-mix(in oklab, white 16%, transparent);
+  backdrop-filter: blur(22px) saturate(140%);
+  box-shadow: var(--shadow-panel);
+}
+
+/* Ambient marketplace backdrop */
+@utility aurora {
+  background-image:
+    radial-gradient(circle at 18% 12%, color-mix(in oklab, var(--primary) 18%, transparent), transparent 45%),
+    radial-gradient(circle at 84% 82%, color-mix(in oklab, var(--accent) 13%, transparent), transparent 45%);
+}
+
+@utility card-lift {
+  transition:
+    transform 0.35s cubic-bezier(0.32, 0.72, 0, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+  &:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in oklab, var(--primary) 45%, transparent);
+    box-shadow: var(--shadow-glow);
+  }
+}
+
+@keyframes drift {
+  0% {
+    transform: translate(0, 0) rotate(-16deg);
+  }
+  50% {
+    transform: translate(22px, -18px) rotate(-13deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(-16deg);
+  }
+}
+
+@keyframes drift-alt {
+  0% {
+    transform: translate(0, 0) rotate(15deg);
+  }
+  50% {
+    transform: translate(-20px, 16px) rotate(18deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(15deg);
+  }
+}
+
+@utility drift-slow {
+  animation: drift 15s ease-in-out infinite;
+}
+
+@utility drift-slow-alt {
+  animation: drift-alt 18s ease-in-out infinite;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility rise-in {
+  animation: rise 0.7s cubic-bezier(0.32, 0.72, 0, 1) both;
+}

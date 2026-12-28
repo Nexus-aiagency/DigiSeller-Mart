@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Center"/>
+   <Font ss:FontName="Calibri" ss:Size="11" ss:Color="#1C1614"/>
+  </Style>
+  <Style ss:ID="Header">
+   <Font ss:FontName="Calibri" ss:Size="11" ss:Bold="1" ss:Color="#FAF7F2"/>
+   <Interior ss:Color="#1C1614" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="Title">
+   <Font ss:FontName="Georgia" ss:Size="16" ss:Bold="1" ss:Color="#1C1614"/>
+  </Style>
+  <Style ss:ID="KPI">
+   <Font ss:FontName="Calibri" ss:Size="14" ss:Bold="1" ss:Color="#A8874E"/>
+   <Interior ss:Color="#FAF7F2" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+  </Style>
+  <Style ss:ID="Money">
+   <NumberFormat ss:Format="#,##0.00"/>
+  </Style>
+  <Style ss:ID="Percent">
+   <NumberFormat ss:Format="0.0%"/>
+  </Style>
+ </Styles>
+
+ <Worksheet ss:Name="Dashboard">
+  <Table>
+   <Column ss:Width="220"/><Column ss:Width="140"/>
+   <Row><Cell ss:StyleID="Title"><Data ss:Type="String">SALON GROWTH KIT — LIVE BOOKING DASHBOARD</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Metrics auto-update from Bookings, Clients &amp; Services tabs.</Data></Cell></Row>
+   <Row/>
+   <Row><Cell ss:StyleID="Header"><Data ss:Type="String">KPI Metric</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Value</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Total Bookings Logged</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=COUNTA(Bookings!A2:A100)"><Data ss:Type="Number">8</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Completed Appointments</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=COUNTIF(Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">5</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Upcoming / Confirmed</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=COUNTIF(Bookings!G2:G100,&quot;Confirmed&quot;)"><Data ss:Type="Number">2</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">No-Shows / Cancelled</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=COUNTIF(Bookings!G2:G100,&quot;No-Show&quot;)"><Data ss:Type="Number">1</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Total Gross Revenue (Completed)</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=SUMIF(Bookings!G2:G100,&quot;Completed&quot;,Bookings!F2:F100)"><Data ss:Type="Number">18300</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Average Ticket Value (Completed)</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=IFERROR(AVERAGEIF(Bookings!G2:G100,&quot;Completed&quot;,Bookings!F2:F100),0)"><Data ss:Type="Number">3660</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Total Stylist Commission (30%)</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=SUM(Bookings!H2:H100)"><Data ss:Type="Number">5490</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Total Registered Clients</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=COUNTA(Clients!A2:A100)"><Data ss:Type="Number">6</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">VIP Members</Data></Cell><Cell ss:StyleID="KPI" ss:Formula="=COUNTIF(Clients!E2:E100,&quot;VIP&quot;)"><Data ss:Type="Number">2</Data></Cell></Row>
+  </Table>
+ </Worksheet>
+
+ <Worksheet ss:Name="Bookings">
+  <Table>
+   <Column ss:Width="90"/><Column ss:Width="100"/><Column ss:Width="130"/><Column ss:Width="150"/><Column ss:Width="110"/><Column ss:Width="90"/><Column ss:Width="100"/><Column ss:Width="110"/><Column ss:Width="110"/>
+   <Row>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Booking ID</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Date</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Client Name</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Service</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Stylist</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Price</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Status</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Stylist Comm (30%)</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Net Salon Rev</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-101</Data></Cell><Cell><Data ss:Type="String">2026-12-01</Data></Cell><Cell><Data ss:Type="String">Ananya Sharma</Data></Cell><Cell><Data ss:Type="String">Keratin Gloss Ritual</Data></Cell><Cell><Data ss:Type="String">Riya</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">5500</Data></Cell><Cell><Data ss:Type="String">Completed</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G2=&quot;Completed&quot;,F2*0.3,0)"><Data ss:Type="Number">1650</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G2=&quot;Completed&quot;,F2-H2,0)"><Data ss:Type="Number">3850</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-102</Data></Cell><Cell><Data ss:Type="String">2026-12-01</Data></Cell><Cell><Data ss:Type="String">Meera Nair</Data></Cell><Cell><Data ss:Type="String">Hydra-Glow Facial</Data></Cell><Cell><Data ss:Type="String">Kavya</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">3200</Data></Cell><Cell><Data ss:Type="String">Completed</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G3=&quot;Completed&quot;,F3*0.3,0)"><Data ss:Type="Number">960</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G3=&quot;Completed&quot;,F3-H3,0)"><Data ss:Type="Number">2240</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-103</Data></Cell><Cell><Data ss:Type="String">2026-12-02</Data></Cell><Cell><Data ss:Type="String">Sanya Kapoor</Data></Cell><Cell><Data ss:Type="String">Dimensional Balayage</Data></Cell><Cell><Data ss:Type="String">Riya</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">6500</Data></Cell><Cell><Data ss:Type="String">Completed</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G4=&quot;Completed&quot;,F4*0.3,0)"><Data ss:Type="Number">1950</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G4=&quot;Completed&quot;,F4-H4,0)"><Data ss:Type="Number">4550</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-104</Data></Cell><Cell><Data ss:Type="String">2026-12-02</Data></Cell><Cell><Data ss:Type="String">Neha Verma</Data></Cell><Cell><Data ss:Type="String">Chrome Gel Manicure</Data></Cell><Cell><Data ss:Type="String">Zoya</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">1600</Data></Cell><Cell><Data ss:Type="String">Completed</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G5=&quot;Completed&quot;,F5*0.3,0)"><Data ss:Type="Number">480</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G5=&quot;Completed&quot;,F5-H5,0)"><Data ss:Type="Number">1120</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-105</Data></Cell><Cell><Data ss:Type="String">2026-12-03</Data></Cell><Cell><Data ss:Type="String">Pooja Mehta</Data></Cell><Cell><Data ss:Type="String">Signature Blowout</Data></Cell><Cell><Data ss:Type="String">Aarav</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">1500</Data></Cell><Cell><Data ss:Type="String">Completed</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G6=&quot;Completed&quot;,F6*0.3,0)"><Data ss:Type="Number">450</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G6=&quot;Completed&quot;,F6-H6,0)"><Data ss:Type="Number">1050</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-106</Data></Cell><Cell><Data ss:Type="String">2026-12-04</Data></Cell><Cell><Data ss:Type="String">Rhea Malhotra</Data></Cell><Cell><Data ss:Type="String">Bridal Trial</Data></Cell><Cell><Data ss:Type="String">Kavya</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">4500</Data></Cell><Cell><Data ss:Type="String">Confirmed</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G7=&quot;Completed&quot;,F7*0.3,0)"><Data ss:Type="Number">0</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G7=&quot;Completed&quot;,F7-H7,0)"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-107</Data></Cell><Cell><Data ss:Type="String">2026-12-04</Data></Cell><Cell><Data ss:Type="String">Ananya Sharma</Data></Cell><Cell><Data ss:Type="String">Spa Pedicure</Data></Cell><Cell><Data ss:Type="String">Zoya</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">1800</Data></Cell><Cell><Data ss:Type="String">Confirmed</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G8=&quot;Completed&quot;,F8*0.3,0)"><Data ss:Type="Number">0</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G8=&quot;Completed&quot;,F8-H8,0)"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">BK-108</Data></Cell><Cell><Data ss:Type="String">2026-12-03</Data></Cell><Cell><Data ss:Type="String">Tara Singh</Data></Cell><Cell><Data ss:Type="String">Precision Haircut</Data></Cell><Cell><Data ss:Type="String">Aarav</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">1200</Data></Cell><Cell><Data ss:Type="String">No-Show</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G9=&quot;Completed&quot;,F9*0.3,0)"><Data ss:Type="Number">0</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=IF(G9=&quot;Completed&quot;,F9-H9,0)"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+
+ <Worksheet ss:Name="Clients">
+  <Table>
+   <Column ss:Width="90"/><Column ss:Width="130"/><Column ss:Width="120"/><Column ss:Width="150"/><Column ss:Width="90"/><Column ss:Width="110"/>
+   <Row>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Client ID</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Full Name</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">WhatsApp</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Favorite Service</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Tier</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Lifetime Spend</Data></Cell>
+   </Row>
+   <Row><Cell><Data ss:Type="String">CL-01</Data></Cell><Cell><Data ss:Type="String">Ananya Sharma</Data></Cell><Cell><Data ss:Type="String">+91 98000 11111</Data></Cell><Cell><Data ss:Type="String">Keratin Gloss Ritual</Data></Cell><Cell><Data ss:Type="String">VIP</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!C2:C100,B2,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">5500</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">CL-02</Data></Cell><Cell><Data ss:Type="String">Meera Nair</Data></Cell><Cell><Data ss:Type="String">+91 98000 22222</Data></Cell><Cell><Data ss:Type="String">Hydra-Glow Facial</Data></Cell><Cell><Data ss:Type="String">Regular</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!C2:C100,B3,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">3200</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">CL-03</Data></Cell><Cell><Data ss:Type="String">Sanya Kapoor</Data></Cell><Cell><Data ss:Type="String">+91 98000 33333</Data></Cell><Cell><Data ss:Type="String">Dimensional Balayage</Data></Cell><Cell><Data ss:Type="String">VIP</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!C2:C100,B4,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">6500</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">CL-04</Data></Cell><Cell><Data ss:Type="String">Neha Verma</Data></Cell><Cell><Data ss:Type="String">+91 98000 44444</Data></Cell><Cell><Data ss:Type="String">Chrome Gel Manicure</Data></Cell><Cell><Data ss:Type="String">Regular</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!C2:C100,B5,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">1600</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">CL-05</Data></Cell><Cell><Data ss:Type="String">Pooja Mehta</Data></Cell><Cell><Data ss:Type="String">+91 98000 55555</Data></Cell><Cell><Data ss:Type="String">Signature Blowout</Data></Cell><Cell><Data ss:Type="String">New</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!C2:C100,B6,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">1500</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">CL-06</Data></Cell><Cell><Data ss:Type="String">Rhea Malhotra</Data></Cell><Cell><Data ss:Type="String">+91 98000 66666</Data></Cell><Cell><Data ss:Type="String">Bridal Trial</Data></Cell><Cell><Data ss:Type="String">Bridal</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!C2:C100,B7,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">0</Data></Cell></Row>
+  </Table>
+ </Worksheet>
+
+ <Worksheet ss:Name="Services">
+  <Table>
+   <Column ss:Width="170"/><Column ss:Width="110"/><Column ss:Width="90"/><Column ss:Width="100"/><Column ss:Width="120"/>
+   <Row>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Service Name</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Category</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Duration (min)</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Base Price</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Revenue Generated</Data></Cell>
+   </Row>
+   <Row><Cell><Data ss:Type="String">Keratin Gloss Ritual</Data></Cell><Cell><Data ss:Type="String">Hair</Data></Cell><Cell><Data ss:Type="Number">90</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">5500</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!D2:D100,A2,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">5500</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Dimensional Balayage</Data></Cell><Cell><Data ss:Type="String">Hair</Data></Cell><Cell><Data ss:Type="Number">150</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">6500</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!D2:D100,A3,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">6500</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Signature Blowout</Data></Cell><Cell><Data ss:Type="String">Hair</Data></Cell><Cell><Data ss:Type="Number">45</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">1500</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!D2:D100,A4,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">1500</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Hydra-Glow Facial</Data></Cell><Cell><Data ss:Type="String">Skin</Data></Cell><Cell><Data ss:Type="Number">60</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">3200</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!D2:D100,A5,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">3200</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Chrome Gel Manicure</Data></Cell><Cell><Data ss:Type="String">Nails</Data></Cell><Cell><Data ss:Type="Number">60</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">1600</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!D2:D100,A6,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">1600</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Bridal Trial</Data></Cell><Cell><Data ss:Type="String">Bridal</Data></Cell><Cell><Data ss:Type="Number">90</Data></Cell><Cell ss:StyleID="Money"><Data ss:Type="Number">4500</Data></Cell><Cell ss:StyleID="Money" ss:Formula="=SUMIFS(Bookings!F2:F100,Bookings!D2:D100,A7,Bookings!G2:G100,&quot;Completed&quot;)"><Data ss:Type="Number">0</Data></Cell></Row>
+  </Table>
+ </Worksheet>
+</Workbook>

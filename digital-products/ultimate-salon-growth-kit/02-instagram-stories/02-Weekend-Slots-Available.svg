@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#FAF7F2"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="210" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#8C6D62" font-weight="700">WEEKEND CHAIR ALERT</text>
+  <text x="540" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#1C1614" font-weight="700">This Weekend's</text>
+  <text x="540" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#C9A96E" font-style="italic">Open Slots</text>
+  <rect x="130" y="540" width="820" height="170" rx="24" fill="#FFFFFF" stroke="#C9A96E" stroke-width="2"/>
+  <text x="190" y="615" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#8C6D62" font-weight="700">FRIDAY</text>
+  <text x="190" y="665" font-family="Georgia, serif" font-size="34" fill="#1C1614">2:30 PM · 5:00 PM (Blowout / Nails)</text>
+  <rect x="130" y="750" width="820" height="170" rx="24" fill="#FFFFFF" stroke="#C9A96E" stroke-width="2"/>
+  <text x="190" y="825" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#8C6D62" font-weight="700">SATURDAY</text>
+  <text x="190" y="875" font-family="Georgia, serif" font-size="34" fill="#1C1614">11:00 AM · 4:15 PM (Cut / Facial)</text>
+  <rect x="130" y="960" width="820" height="170" rx="24" fill="#FFFFFF" stroke="#C9A96E" stroke-width="2"/>
+  <text x="190" y="1035" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#8C6D62" font-weight="700">SUNDAY</text>
+  <text x="190" y="1085" font-family="Georgia, serif" font-size="34" fill="#1C1614">12:00 PM · 3:30 PM (Head Spa)</text>
+  <rect x="220" y="1520" width="640" height="100" rx="50" fill="#1C1614"/>
+  <text x="540" y="1582" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" letter-spacing="3" fill="#FAF7F2" font-weight="700">DM YOUR PREFERRED TIME</text>
+</svg>

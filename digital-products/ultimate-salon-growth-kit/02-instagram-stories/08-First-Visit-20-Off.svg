@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#EFE7DC"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="240" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#8C6D62" font-weight="700">NEW CLIENT GIFT</text>
+  <text x="540" y="370" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#1C1614" font-weight="700">20% OFF</text>
+  <text x="540" y="465" text-anchor="middle" font-family="Georgia, serif" font-size="68" fill="#C9A96E" font-style="italic">Your First Visit</text>
+  <circle cx="540" cy="860" r="240" fill="#1C1614" stroke="#C9A96E" stroke-width="4"/>
+  <text x="540" y="845" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" letter-spacing="4" fill="#C9A96E">USE CODE</text>
+  <text x="540" y="925" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#FAF7F2" font-weight="700">GLOW20</text>
+  <text x="540" y="1240" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="28" fill="#2A2421">Valid on Hair, Skin, Nails &amp; Head Spa</text>
+  <rect x="220" y="1480" width="640" height="100" rx="50" fill="#1C1614"/>
+  <text x="540" y="1542" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" letter-spacing="3" fill="#FAF7F2" font-weight="700">DM "GLOW20" TO CLAIM</text>
+</svg>

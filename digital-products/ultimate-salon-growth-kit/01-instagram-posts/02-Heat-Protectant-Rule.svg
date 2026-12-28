@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#FAF7F2"/>
+  <rect x="44" y="44" width="992" height="992" fill="none" stroke="#C9A96E" stroke-width="2.5"/>
+  <text x="540" y="170" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="8" fill="#8C6D62" font-weight="700">STYLIST TIP · SAVE THIS</text>
+  <text x="540" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="70" fill="#1C1614" font-weight="700">3 Wash-Day Rules</text>
+  <text x="540" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="70" fill="#C9A96E" font-style="italic">For Glossy Hair</text>
+  <rect x="130" y="430" width="820" height="130" rx="20" fill="#FFFFFF" stroke="#C9A96E" stroke-width="1.5"/>
+  <text x="180" y="505" font-family="Georgia, serif" font-size="30" fill="#1C1614"><tspan fill="#C9A96E" font-weight="700">01  </tspan>Shampoo scalp only; condition lengths</text>
+  <rect x="130" y="590" width="820" height="130" rx="20" fill="#FFFFFF" stroke="#C9A96E" stroke-width="1.5"/>
+  <text x="180" y="665" font-family="Georgia, serif" font-size="30" fill="#1C1614"><tspan fill="#C9A96E" font-weight="700">02  </tspan>Use lukewarm water + cool final rinse</text>
+  <rect x="130" y="750" width="820" height="130" rx="20" fill="#FFFFFF" stroke="#C9A96E" stroke-width="1.5"/>
+  <text x="180" y="825" font-family="Georgia, serif" font-size="30" fill="#1C1614"><tspan fill="#C9A96E" font-weight="700">03  </tspan>Never apply heat without heat protectant</text>
+  <text x="540" y="965" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="4" fill="#8C6D62">@YOURSALONHANDLE  ·  SHARE WITH A FRIEND</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" width="1240" height="1754">
+  <rect width="1240" height="1754" fill="#1C1614"/>
+  <rect x="44" y="44" width="1152" height="1666" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="620" y="150" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="8" fill="#C9A96E" font-weight="600">CURATED EXPERIENCE</text>
+  <text x="620" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="68" fill="#FAF7F2" font-weight="700">Complete Luxury Menu</text>
+  <line x1="480" y1="270" x2="760" y2="270" stroke="#C9A96E" stroke-width="2"/>
+
+  <text x="110" y="360" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">HAIR</text>
+  <text x="110" y="410" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Precision Cut &amp; Blowout</text><text x="580" y="410" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹1,500 / $55</text>
+  <text x="110" y="460" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Glass-Hair Blowout</text><text x="580" y="460" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹1,200 / $45</text>
+  <text x="110" y="510" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Dimensional Balayage</text><text x="580" y="510" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹6,500 / $210</text>
+  <text x="110" y="560" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Keratin Silk Gloss</text><text x="580" y="560" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹5,500 / $195</text>
+  <text x="110" y="610" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Scalp Detox Head Spa</text><text x="580" y="610" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹2,800 / $95</text>
+
+  <text x="660" y="360" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">SKIN &amp; FACIALS</text>
+  <text x="660" y="410" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Hydra-Glow Facial</text><text x="1130" y="410" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹3,200 / $110</text>
+  <text x="660" y="460" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Sculpt &amp; Lift Facial</text><text x="1130" y="460" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹3,800 / $130</text>
+  <text x="660" y="510" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Barrier Recovery Ritual</text><text x="1130" y="510" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹2,900 / $95</text>
+  <text x="660" y="560" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Mandelic Glow Peel</text><text x="1130" y="560" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹2,500 / $85</text>
+  <text x="660" y="610" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Dermaplaning Add-On</text><text x="1130" y="610" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹1,200 / $40</text>
+
+  <line x1="110" y1="680" x2="1130" y2="680" stroke="#C9A96E" stroke-width="1" opacity="0.4"/>
+
+  <text x="110" y="750" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">NAILS &amp; LASHES</text>
+  <text x="110" y="800" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Builder Gel Manicure</text><text x="580" y="800" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹1,600 / $55</text>
+  <text x="110" y="850" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Soft-Gel Extensions</text><text x="580" y="850" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹2,600 / $85</text>
+  <text x="110" y="900" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Botanical Spa Pedicure</text><text x="580" y="900" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹1,800 / $60</text>
+  <text x="110" y="950" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Keratin Lash Lift + Tint</text><text x="580" y="950" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹2,200 / $75</text>
+  <text x="110" y="1000" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Brow Lamination</text><text x="580" y="1000" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹1,900 / $65</text>
+
+  <text x="660" y="750" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">BRIDAL &amp; GLAM</text>
+  <text x="660" y="800" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">HD Bridal Glam</text><text x="1130" y="800" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹18,000 / $450</text>
+  <text x="660" y="850" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Airbrush Royal Bridal</text><text x="1130" y="850" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹28,000 / $690</text>
+  <text x="660" y="900" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Party Soft Glam</text><text x="1130" y="900" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹6,500 / $180</text>
+  <text x="660" y="950" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Express Desk-to-Dinner</text><text x="1130" y="950" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹3,200 / $95</text>
+  <text x="660" y="1000" font-family="Georgia, serif" font-size="26" fill="#FAF7F2">Private Bridal Trial</text><text x="1130" y="1000" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">₹4,000 / $125</text>
+
+  <rect x="110" y="1120" width="1020" height="270" rx="24" fill="#2A2421" stroke="#C9A96E" stroke-width="2"/>
+  <text x="620" y="1195" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#FAF7F2">VIP Glow Club Membership</text>
+  <text x="620" y="1250" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#C9A96E">2 Signature Blowouts + 1 Hydra-Glow Facial + 15% Off All Add-Ons</text>
+  <text x="620" y="1320" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="32" font-weight="700" fill="#FAF7F2">₹4,499 / mo  ·  $149 / mo</text>
+
+  <rect x="110" y="1480" width="1020" height="96" rx="48" fill="#C9A96E"/>
+  <text x="620" y="1538" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" letter-spacing="3" fill="#1C1614" font-weight="700">RESERVE YOUR CHAIR · +91 98XXX XXXXX · @YOURSALONHANDLE</text>
+</svg>

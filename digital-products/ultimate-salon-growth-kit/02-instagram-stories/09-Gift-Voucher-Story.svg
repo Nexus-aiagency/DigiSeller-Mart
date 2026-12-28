@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#1C1614"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#C9A96E" font-weight="700">LUXURY GIFTING</text>
+  <text x="540" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="80" fill="#FAF7F2" font-weight="700">Gift 2 Hours</text>
+  <text x="540" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="80" fill="#C9A96E" font-style="italic">of Pure Calm</text>
+  <rect x="130" y="620" width="820" height="480" rx="32" fill="#FAF7F2" stroke="#C9A96E" stroke-width="4"/>
+  <text x="540" y="790" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#1C1614" font-weight="700">GIFT VOUCHER</text>
+  <text x="540" y="870" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#C9A96E" font-weight="700">DIGITAL &amp; GOLD-FOILED PRINT</text>
+  <text x="540" y="950" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" fill="#8C6D62">Starting at ₹2,000 / $50</text>
+  <rect x="220" y="1480" width="640" height="100" rx="50" fill="#C9A96E"/>
+  <text x="540" y="1542" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" letter-spacing="3" fill="#1C1614" font-weight="700">DM "GIFT" TO ORDER NOW</text>
+</svg>

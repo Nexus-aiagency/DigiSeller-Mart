@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#FAF7F2"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#8C6D62" font-weight="700">BOOKING CALENDAR</text>
+  <text x="540" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="80" fill="#1C1614" font-weight="700">Next Month's</text>
+  <text x="540" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="80" fill="#C9A96E" font-style="italic">Calendar Is Open</text>
+  <rect x="140" y="600" width="800" height="580" rx="32" fill="#FFFFFF" stroke="#C9A96E" stroke-width="2"/>
+  <text x="540" y="750" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#1C1614">Lock In Your Preferred:</text>
+  <text x="540" y="850" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="30" fill="#2A2421">• Senior Stylist Weekend Slots</text>
+  <text x="540" y="930" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="30" fill="#2A2421">• Monthly Facial &amp; Scalp Rituals</text>
+  <text x="540" y="1010" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="30" fill="#2A2421">• Bridal &amp; Pre-Event Trials</text>
+  <rect x="220" y="1480" width="640" height="100" rx="50" fill="#1C1614"/>
+  <text x="540" y="1542" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" letter-spacing="3" fill="#FAF7F2" font-weight="700">TAP LINK TO RESERVE</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#1C1614"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#C9A96E" font-weight="700">RARE OPENING</text>
+  <text x="540" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#FAF7F2" font-weight="700">Same-Day</text>
+  <text x="540" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#C9A96E" font-style="italic">Slot Available!</text>
+  <rect x="140" y="640" width="800" height="400" rx="32" fill="#2A2421" stroke="#C9A96E" stroke-width="2"/>
+  <text x="540" y="790" text-anchor="middle" font-family="Georgia, serif" font-size="68" fill="#FAF7F2" font-weight="700">TODAY · 4:00 PM</text>
+  <text x="540" y="885" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="28" fill="#C9A96E">Haircut · Blowout · Gloss · Facial</text>
+  <text x="540" y="960" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#B8ADA4">With Senior Stylist · 1 Spot Only</text>
+  <rect x="220" y="1480" width="640" height="100" rx="50" fill="#C9A96E"/>
+  <text x="540" y="1542" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" letter-spacing="3" fill="#1C1614" font-weight="700">DM "MINE" TO CLAIM</text>
+</svg>

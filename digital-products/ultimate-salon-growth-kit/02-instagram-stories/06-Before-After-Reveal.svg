@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#FAF7F2"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="190" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#8C6D62" font-weight="700">TRANSFORMATION</text>
+  <text x="540" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="76" fill="#1C1614" font-weight="700">Before &amp; After</text>
+  <rect x="110" y="380" width="860" height="520" rx="28" fill="#EFE7DC" stroke="#C9A96E" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="540" y="650" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#8C6D62" font-weight="700">BEFORE PHOTO</text>
+  <rect x="110" y="950" width="860" height="520" rx="28" fill="#1C1614" stroke="#C9A96E" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="540" y="1220" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#C9A96E" font-weight="700">AFTER PHOTO (GLOSS / COLOR)</text>
+  <rect x="240" y="1560" width="600" height="96" rx="48" fill="#1C1614"/>
+  <text x="540" y="1620" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" letter-spacing="3" fill="#FAF7F2" font-weight="700">BOOK THIS LOOK · LINK IN BIO</text>
+</svg>

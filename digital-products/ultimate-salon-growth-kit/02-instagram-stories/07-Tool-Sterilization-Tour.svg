@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#1C1614"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="210" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#C9A96E" font-weight="700">HYGIENE STANDARD</text>
+  <text x="540" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="78" fill="#FAF7F2" font-weight="700">Hospital-Grade</text>
+  <text x="540" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="78" fill="#C9A96E" font-style="italic">Sterilization</text>
+  <rect x="120" y="540" width="840" height="720" rx="32" fill="#2A2421" stroke="#C9A96E" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="540" y="910" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#C9A96E">INSERT SEALED POUCH / UV CABINET CLIP</text>
+  <text x="540" y="1420" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#E5DDD0">Every metal tool is sealed fresh for every single guest.</text>
+  <text x="540" y="1620" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#8C6D62">@YOURSALONHANDLE</text>
+</svg>

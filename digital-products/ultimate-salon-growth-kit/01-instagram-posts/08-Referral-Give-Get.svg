@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#EFE7DC"/>
+  <rect x="44" y="44" width="992" height="992" fill="none" stroke="#C9A96E" stroke-width="2.5"/>
+  <text x="540" y="185" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="8" fill="#8C6D62" font-weight="700">REFERRAL PERKS</text>
+  <text x="540" y="315" text-anchor="middle" font-family="Georgia, serif" font-size="76" fill="#1C1614" font-weight="700">Give ₹500 / $20</text>
+  <text x="540" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="76" fill="#C9A96E" font-style="italic">Get ₹500 / $20</text>
+  <rect x="150" y="490" width="780" height="290" rx="24" fill="#FAF7F2" stroke="#C9A96E" stroke-width="2"/>
+  <text x="540" y="595" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#2A2421">Refer a friend to [Salon Name].</text>
+  <text x="540" y="660" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#2A2421">They save on their 1st visit — you earn credit on your next!</text>
+  <rect x="260" y="850" width="560" height="84" rx="42" fill="#1C1614"/>
+  <text x="540" y="902" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="3" fill="#FAF7F2" font-weight="700">ASK RECEPTION FOR YOUR CODE</text>
+</svg>

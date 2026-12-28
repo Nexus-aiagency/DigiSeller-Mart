@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" width="1240" height="1754">
+  <rect width="1240" height="1754" fill="#1C1614"/>
+  <rect x="48" y="48" width="1144" height="1658" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="620" y="155" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="8" fill="#C9A96E" font-weight="600">SKIN &amp; AESTHETICS BAR</text>
+  <text x="620" y="245" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#FAF7F2" font-weight="700">Facial &amp; Glow Menu</text>
+  <line x1="480" y1="280" x2="760" y2="280" stroke="#C9A96E" stroke-width="2"/>
+
+  <text x="120" y="385" font-family="Georgia, serif" font-size="32" fill="#FAF7F2">Signature Hydra-Glow Facial</text>
+  <text x="1120" y="385" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#C9A96E">₹3,200 / $110</text>
+  <text x="120" y="425" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#B8ADA4">Vortex deep cleanse, gentle peel, hyaluronic infusion &amp; LED therapy (60 min)</text>
+
+  <text x="120" y="520" font-family="Georgia, serif" font-size="32" fill="#FAF7F2">Sculpt &amp; Lymphatic Lift Facial</text>
+  <text x="1120" y="520" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#C9A96E">₹3,800 / $130</text>
+  <text x="120" y="560" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#B8ADA4">Buccal &amp; gua sha sculpting massage for instant de-puffing and contour</text>
+
+  <text x="120" y="655" font-family="Georgia, serif" font-size="32" fill="#FAF7F2">Ceramide Barrier Recovery Ritual</text>
+  <text x="1120" y="655" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#C9A96E">₹2,900 / $95</text>
+  <text x="120" y="695" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#B8ADA4">Calms redness, restores hydration, ideal for sensitive or post-travel skin</text>
+
+  <text x="120" y="790" font-family="Georgia, serif" font-size="32" fill="#FAF7F2">Lactic &amp; Mandelic Glow Peel</text>
+  <text x="1120" y="790" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#C9A96E">₹2,500 / $85</text>
+  <text x="120" y="830" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#B8ADA4">Zero-downtime resurfacing for pigmentation, dullness &amp; uneven tone</text>
+
+  <text x="120" y="925" font-family="Georgia, serif" font-size="32" fill="#FAF7F2">Velvet Dermaplaning + Enzyme Mask</text>
+  <text x="1120" y="925" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#C9A96E">₹2,400 / $80</text>
+  <text x="120" y="965" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#B8ADA4">Removes peach fuzz &amp; dead cells for airbrushed makeup application</text>
+
+  <rect x="120" y="1060" width="1000" height="340" rx="24" fill="#2A2421" stroke="#C9A96E" stroke-width="1.5"/>
+  <text x="170" y="1130" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">LUXURY ADD-ON BOOSTERS</text>
+  <text x="170" y="1200" font-family="Georgia, serif" font-size="28" fill="#FAF7F2">Red Light Collagen LED (20 min)</text>
+  <text x="1070" y="1200" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#C9A96E">+ ₹800 / $25</text>
+  <text x="170" y="1265" font-family="Georgia, serif" font-size="28" fill="#FAF7F2">24K Gold Hydro-Jelly Mask</text>
+  <text x="1070" y="1265" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#C9A96E">+ ₹900 / $30</text>
+  <text x="170" y="1330" font-family="Georgia, serif" font-size="28" fill="#FAF7F2">Cryo Under-Eye Depuff Ritual</text>
+  <text x="1070" y="1330" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#C9A96E">+ ₹600 / $20</text>
+
+  <rect x="120" y="1530" width="1000" height="90" rx="45" fill="#C9A96E"/>
+  <text x="620" y="1585" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" letter-spacing="3" fill="#1C1614" font-weight="700">BOOK YOUR SKIN CONSULTATION · @YOURSALONHANDLE</text>
+</svg>

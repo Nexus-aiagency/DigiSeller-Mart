@@ -1,0 +1,27 @@
+# DigiSeller Mart
+User-agent: *
+Allow: /
+Disallow: /auth
+Disallow: /dashboard
+Disallow: /library
+Disallow: /vault
+Disallow: /order-success
+Disallow: /_serverFn/
+
+# AI / answer-engine crawlers are welcome to read the public catalogue
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://digiseller-mart.lovable.app/sitemap.xml

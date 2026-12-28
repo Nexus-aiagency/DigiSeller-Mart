@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" width="1240" height="1754">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8BC87"/>
+      <stop offset="50%" stop-color="#C9A96E"/>
+      <stop offset="100%" stop-color="#A8874E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1240" height="1754" fill="#FAF7F2"/>
+  <rect x="64" y="64" width="1112" height="1626" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+  <rect x="84" y="84" width="1072" height="1586" fill="none" stroke="#1C1614" stroke-width="1" opacity="0.25"/>
+  <text x="620" y="210" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="24" letter-spacing="8" fill="#8C6D62" font-weight="600">YOUR SALON NAME</text>
+  <line x1="520" y1="245" x2="720" y2="245" stroke="#C9A96E" stroke-width="2"/>
+  <text x="620" y="380" text-anchor="middle" font-family="Georgia, Playfair Display, serif" font-size="84" fill="#1C1614" font-weight="700">Loved Your</text>
+  <text x="620" y="475" text-anchor="middle" font-family="Georgia, Playfair Display, serif" font-size="84" fill="#C9A96E" font-style="italic">Experience?</text>
+  <text x="620" y="555" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="28" fill="#2A2421">Scan below to leave us a 30-second Google review</text>
+  <text x="620" y="600" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="24" fill="#8C6D62">and receive a complimentary mini hair/hand ritual on your next visit.</text>
+  <rect x="370" y="680" width="500" height="500" rx="28" fill="#FFFFFF" stroke="#C9A96E" stroke-width="3"/>
+  <rect x="410" y="720" width="420" height="420" rx="16" fill="#FAF7F2" stroke="#1C1614" stroke-width="1.5" stroke-dasharray="10 8"/>
+  <text x="620" y="915" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="28" font-weight="700" fill="#1C1614">PLACE YOUR</text>
+  <text x="620" y="960" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="28" font-weight="700" fill="#C9A96E">GOOGLE QR CODE</text>
+  <text x="620" y="1005" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="22" fill="#8C6D62">HERE</text>
+  <text x="620" y="1290" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#C9A96E" letter-spacing="10">★ ★ ★ ★ ★</text>
+  <rect x="310" y="1360" width="620" height="90" rx="45" fill="#1C1614"/>
+  <text x="620" y="1415" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="26" font-weight="600" letter-spacing="3" fill="#FAF7F2">TAG US @YOURSALONHANDLE</text>
+  <text x="620" y="1560" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="22" fill="#8C6D62">Thank you for supporting independent luxury beauty.</text>
+</svg>

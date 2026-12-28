@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" width="1240" height="1754">
+  <rect width="1240" height="1754" fill="#FAF7F2"/>
+  <rect x="48" y="48" width="1144" height="1658" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <rect x="64" y="64" width="1112" height="1626" fill="none" stroke="#1C1614" stroke-width="1" opacity="0.2"/>
+  <text x="620" y="160" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="20" letter-spacing="8" fill="#8C6D62" font-weight="600">YOUR SALON NAME</text>
+  <text x="620" y="245" text-anchor="middle" font-family="Georgia, Playfair Display, serif" font-size="72" fill="#1C1614" font-weight="700">Hair Atelier Menu</text>
+  <line x1="480" y1="280" x2="760" y2="280" stroke="#C9A96E" stroke-width="2.5"/>
+
+  <text x="120" y="370" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">CUTS &amp; STYLING</text>
+  <text x="120" y="430" font-family="Georgia, serif" font-size="30" fill="#1C1614">Signature Precision Haircut &amp; Blowout</text>
+  <text x="1120" y="430" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹1,500 / $55</text>
+  <text x="120" y="468" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">Consultation, relaxing wash, tailored cut &amp; round-brush finish</text>
+
+  <text x="120" y="545" font-family="Georgia, serif" font-size="30" fill="#1C1614">Glass-Hair Luxury Blowout</text>
+  <text x="1120" y="545" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹1,200 / $45</text>
+  <text x="120" y="583" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">45-minute volume or sleek silk blowout with shine mist</text>
+
+  <text x="120" y="660" font-family="Georgia, serif" font-size="30" fill="#1C1614">Bridal / Editorial Updo Styling</text>
+  <text x="1120" y="660" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹3,500 / $120</text>
+  <text x="120" y="698" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">Sculpted waves, chignon, or accessory-ready red carpet styling</text>
+
+  <line x1="120" y1="755" x2="1120" y2="755" stroke="#E5DDD0" stroke-width="1.5"/>
+  <text x="120" y="820" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">COLOR &amp; DIMENSION</text>
+
+  <text x="120" y="880" font-family="Georgia, serif" font-size="30" fill="#1C1614">Lived-In Dimensional Balayage</text>
+  <text x="1120" y="880" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹6,500 / $210</text>
+  <text x="120" y="918" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">Hand-painted ribbons, root melt, custom gloss &amp; bond builder</text>
+
+  <text x="120" y="995" font-family="Georgia, serif" font-size="30" fill="#1C1614">Global Rich Color + Gloss</text>
+  <text x="1120" y="995" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹4,200 / $135</text>
+  <text x="120" y="1033" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">Ammonia-free luminous coverage with cuticle-sealing glaze</text>
+
+  <text x="120" y="1110" font-family="Georgia, serif" font-size="30" fill="#1C1614">Custom Toner &amp; Shine Refresh</text>
+  <text x="1120" y="1110" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹2,200 / $75</text>
+  <text x="120" y="1148" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">Neutralizes brassiness and restores mirror reflection in 30 mins</text>
+
+  <line x1="120" y1="1205" x2="1120" y2="1205" stroke="#E5DDD0" stroke-width="1.5"/>
+  <text x="120" y="1270" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="5" fill="#C9A96E" font-weight="700">SMOOTHING &amp; SCALP RITUALS</text>
+
+  <text x="120" y="1330" font-family="Georgia, serif" font-size="30" fill="#1C1614">Keratin Silk Gloss Ritual</text>
+  <text x="1120" y="1330" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹5,500 / $195</text>
+  <text x="120" y="1368" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">Formaldehyde-free frizz control &amp; mirror shine for up to 12 weeks</text>
+
+  <text x="120" y="1445" font-family="Georgia, serif" font-size="30" fill="#1C1614">Japanese-Inspired Scalp Detox Spa</text>
+  <text x="1120" y="1445" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="700" fill="#1C1614">₹2,800 / $95</text>
+  <text x="120" y="1483" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#8C6D62">60-min steam therapy, exfoliation, lymphatic massage &amp; mask</text>
+
+  <rect x="120" y="1555" width="1000" height="90" rx="45" fill="#1C1614"/>
+  <text x="620" y="1610" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" letter-spacing="3" fill="#FAF7F2" font-weight="600">BOOK ON WHATSAPP: +91 98XXX XXXXX  |  @YOURSALONHANDLE</text>
+</svg>

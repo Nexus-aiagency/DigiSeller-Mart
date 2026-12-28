@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1789660665138,
+      "tag": "0000_digiseller_core_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1789716656716,
+      "tag": "0001_increment_product_sales",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#EFE7DC"/>
+  <rect x="44" y="44" width="992" height="992" fill="none" stroke="#C9A96E" stroke-width="2.5"/>
+  <text x="540" y="185" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="8" fill="#8C6D62" font-weight="700">TUE – THU QUIET HOURS</text>
+  <text x="540" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="74" fill="#1C1614" font-weight="700">Weekday Calm</text>
+  <text x="540" y="395" text-anchor="middle" font-family="Georgia, serif" font-size="74" fill="#C9A96E" font-style="italic">Bonus Ritual</text>
+  <rect x="140" y="470" width="800" height="300" rx="24" fill="#FAF7F2" stroke="#C9A96E" stroke-width="2"/>
+  <text x="540" y="575" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#2A2421">Book any Tue–Thu between 11 AM &amp; 3 PM</text>
+  <text x="540" y="655" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#1C1614">Enjoy a Complimentary Deep Conditioning Mask</text>
+  <rect x="260" y="845" width="560" height="80" rx="40" fill="#1C1614"/>
+  <text x="540" y="895" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="3" fill="#FAF7F2" font-weight="700">RESERVE WEEKDAY SLOT</text>
+</svg>

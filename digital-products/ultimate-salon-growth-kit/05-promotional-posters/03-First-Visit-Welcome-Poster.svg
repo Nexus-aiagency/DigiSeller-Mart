@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" width="1240" height="1754">
+  <rect width="1240" height="1754" fill="#FAF7F2"/>
+  <rect x="48" y="48" width="1144" height="1658" fill="none" stroke="#1C1614" stroke-width="2"/>
+  <rect x="68" y="68" width="1104" height="1618" fill="none" stroke="#C9A96E" stroke-width="2"/>
+  <text x="620" y="210" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#C9A96E" font-weight="700">NEW CLIENT INVITATION</text>
+  <text x="620" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#1C1614" font-weight="700">Your First Visit,</text>
+  <text x="620" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#C9A96E" font-style="italic">Elevated.</text>
+  <circle cx="620" cy="760" r="240" fill="#1C1614" stroke="#C9A96E" stroke-width="4"/>
+  <text x="620" y="740" text-anchor="middle" font-family="Georgia, serif" font-size="112" fill="#C9A96E" font-weight="700">20%</text>
+  <text x="620" y="820" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="34" letter-spacing="8" fill="#FAF7F2" font-weight="700">OFF</text>
+  <text x="620" y="875" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" fill="#B8ADA4">YOUR FIRST SERVICE</text>
+  <text x="620" y="1140" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#1C1614">Haircuts · Color · Facials · Nail Bar</text>
+  <text x="620" y="1210" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" fill="#8C6D62">Use Code: GLOW20 when booking via WhatsApp or Link in Bio</text>
+  <rect x="280" y="1350" width="680" height="96" rx="48" fill="#1C1614"/>
+  <text x="620" y="1408" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="25" letter-spacing="3" fill="#FAF7F2" font-weight="600">CLAIM YOUR WELCOME GIFT TODAY</text>
+  <text x="620" y="1590" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="5" fill="#8C6D62">YOUR SALON NAME · +91 98XXX XXXXX</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#FAF7F2"/>
+  <rect x="44" y="44" width="992" height="992" fill="none" stroke="#C9A96E" stroke-width="2.5"/>
+  <text x="540" y="150" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="8" fill="#8C6D62" font-weight="700">FOUNDER NOTE</text>
+  <text x="540" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="66" fill="#1C1614" font-weight="700">Meet Your Founder</text>
+  <circle cx="540" cy="495" r="200" fill="#EFE7DC" stroke="#C9A96E" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="540" y="505" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#8C6D62" font-weight="700">FOUNDER PORTRAIT</text>
+  <text x="540" y="795" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#1C1614" font-style="italic">"A space where you never feel rushed,</text>
+  <text x="540" y="845" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#1C1614" font-style="italic">never feel upsold, and always leave glowing."</text>
+  <text x="540" y="945" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="20" letter-spacing="4" fill="#8C6D62">— [FOUNDER NAME] · @YOURSALONHANDLE</text>
+</svg>

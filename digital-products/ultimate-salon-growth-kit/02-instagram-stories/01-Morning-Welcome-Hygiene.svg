@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#1C1614"/>
+  <rect x="48" y="48" width="984" height="1824" rx="36" fill="none" stroke="#C9A96E" stroke-width="3"/>
+  <text x="540" y="210" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" letter-spacing="8" fill="#C9A96E" font-weight="700">GOOD MORNING · 9:00 AM</text>
+  <text x="540" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="84" fill="#FAF7F2" font-weight="700">Doors Open.</text>
+  <text x="540" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="84" fill="#C9A96E" font-style="italic">Tools Sterilized.</text>
+  <rect x="120" y="540" width="840" height="760" rx="32" fill="#2A2421" stroke="#C9A96E" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="540" y="910" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="28" fill="#C9A96E" font-weight="600">INSERT MORNING SALON VIDEO / PHOTO</text>
+  <text x="540" y="1440" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="28" fill="#E5DDD0">Espresso brewing · Fresh linens · Calm vibes</text>
+  <rect x="240" y="1560" width="600" height="96" rx="48" fill="#C9A96E"/>
+  <text x="540" y="1620" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="26" letter-spacing="3" fill="#1C1614" font-weight="700">TAP TO BOOK TODAY</text>
+</svg>

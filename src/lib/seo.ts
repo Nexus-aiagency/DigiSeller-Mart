@@ -56,3 +56,71 @@ export const websiteLd = {
  * (e.g. Razorpay/Cashfree) creates orders and confirms payments server-side.
  */
 export const PAYMENTS_ENABLED = false;
+type FaqItem = {
+  question: string;
+  answer: string;
+};
+
+type BreadcrumbItem = {
+  name: string;
+  url: string;
+};
+
+type ProductSchemaInput = {
+  name: string;
+  description: string;
+  url: string;
+  image: string;
+  priceCents: number;
+  currency: string;
+  category?: string;
+  rating?: number;
+  reviewCount?: number;
+};
+
+export function buildBreadcrumbSchema(items: BreadcrumbItem[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  };
+}
+
+export function buildFaqSchema(faqs: readonly FaqItem[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
+export function buildProductSchema(product: ProductSchemaInput) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    description: product.description,
+    image: absoluteUrl(product.image),
+    category: product.category,
+    offers: {
+      "@type": "Offer",
+      url: product.url,
+      priceCurrency: product.currency,
+      price: (product.priceCents / 100).toFixed(2),
+      availability: "https://schema.org/InStock",
+      itemCondition: "https://schema.org/NewCondition",
+    },
+  };
+}

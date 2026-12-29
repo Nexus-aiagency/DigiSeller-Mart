@@ -1,12 +1,9 @@
+import { CONTACT_EMAIL, SITE_NAME, SITE_URL, SOCIAL_PROFILES } from "./site-config";
+
 /**
- * Central SEO helpers. Set SITE_URL in your host's environment to your real
- * production domain (e.g. https://digiseller.in); the fallback is the Lovable URL.
+ * Central SEO helpers. The site address lives in ./site-config.ts (one place).
  */
-export const SITE_NAME = "DigiSeller Mart";
-export const SITE_URL = (
-  (typeof process !== "undefined" ? process.env?.["SITE_URL"] : undefined) ??
-  "https://digiseller-mart.lovable.app"
-).replace(/\/$/, "");
+export { SITE_NAME, SITE_URL };
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.png`;
 
 export function absoluteUrl(path: string): string {
@@ -32,6 +29,8 @@ export const organizationLd = {
   name: SITE_NAME,
   url: SITE_URL,
   logo: `${SITE_URL}/favicon.svg`,
+  email: CONTACT_EMAIL,
+  ...(SOCIAL_PROFILES.length ? { sameAs: SOCIAL_PROFILES } : {}),
   description:
     "DigiSeller Mart is an India-first marketplace for templates, ebooks, courses, AI prompt packs and other digital downloads made by independent creators.",
 };

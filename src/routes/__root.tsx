@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { supabase } from "@/integrations/supabase/client";
 import { DEFAULT_OG_IMAGE, SITE_NAME } from "../lib/seo";
+import { BING_SITE_VERIFICATION, GOOGLE_SITE_VERIFICATION } from "../lib/site-config";
 
 function NotFoundComponent() {
   return (
@@ -91,6 +92,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: DEFAULT_OG_IMAGE },
       { name: "theme-color", content: "#0b1220" },
+      ...(GOOGLE_SITE_VERIFICATION
+        ? [{ name: "google-site-verification", content: GOOGLE_SITE_VERIFICATION }]
+        : []),
+      ...(BING_SITE_VERIFICATION ? [{ name: "msvalidate.01", content: BING_SITE_VERIFICATION }] : []),
     ],
     links: [
       {

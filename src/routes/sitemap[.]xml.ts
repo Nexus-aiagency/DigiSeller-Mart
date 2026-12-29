@@ -12,8 +12,11 @@ export const Route = createFileRoute("/sitemap.xml")({
         const urls: { loc: string; lastmod?: string | undefined; priority: string }[] = [
           { loc: absoluteUrl("/"), priority: "1.0" },
           { loc: absoluteUrl("/discover"), priority: "0.9" },
+          { loc: absoluteUrl("/businessflow-kit"), priority: "0.9" },
           { loc: absoluteUrl("/categories"), priority: "0.7" },
           { loc: absoluteUrl("/sell"), priority: "0.7" },
+          { loc: absoluteUrl("/about"), priority: "0.6" },
+          { loc: absoluteUrl("/faq"), priority: "0.6" },
         ];
 
         try {

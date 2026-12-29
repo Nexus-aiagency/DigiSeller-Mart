@@ -7,12 +7,20 @@ const columns = [
     links: [
       { label: "Discover", to: "/discover" },
       { label: "Categories", to: "/categories" },
+      { label: "BusinessFlow Kit", to: "/businessflow-kit" },
     ],
   },
   {
     title: "Creators",
     links: [
       { label: "Become a Seller", to: "/sell" },
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      { label: "About", to: "/about" },
+      { label: "FAQ", to: "/faq" },
     ],
   },
 ] as const;

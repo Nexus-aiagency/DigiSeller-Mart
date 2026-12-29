@@ -47,8 +47,6 @@ export const Route = createFileRoute("/businessflow-kit")({
             image: "/images/businessflow-kit/bfk-01.webp",
             priceCents: BUSINESSFLOW_PRICE_CENTS,
             currency: "INR",
-            rating: 4.9,
-            reviewCount: 42,
             category: "Productivity & Finance Templates",
           }),
         ),

@@ -25,14 +25,18 @@ export const SOCIAL_PROFILES: string[] = [
   "https://github.com/Nexus-aiagency/DigiSeller-Mart",
 ];
 
+
 /**
- * Search-console verification tokens. Put the token (not the whole tag) here,
- * or set VITE_GOOGLE_SITE_VERIFICATION / VITE_BING_SITE_VERIFICATION.
+ * Search-console verification tokens.
+ * Put the token (not the whole meta tag) here.
  */
 export const GOOGLE_SITE_VERIFICATION =
-  (import.meta.env?.VITE_GOOGLE_SITE_VERIFICATION as string | undefined) ?? "";
+  ((import.meta.env?.VITE_GOOGLE_SITE_VERIFICATION as string | undefined)?.trim()) ||
+  "sy7LEoKoH8ARJHSbMN7VFwWWKzr6qJHmazGHaIBWbwg";
+
 export const BING_SITE_VERIFICATION =
   (import.meta.env?.VITE_BING_SITE_VERIFICATION as string | undefined) ?? "";
+
 
 /** IndexNow key. The same value must exist as public/<key>.txt. */
 export const INDEXNOW_KEY = "b7e2f4a91c3d4e5f8a6b0c1d2e3f4a5b";
